@@ -1,5 +1,64 @@
 [
   {
+    "id": "ask-hn-how-do-i-stop-getting-dumber-1797351542749",
+    "title": "Ask HN: How do I stop getting dumber",
+    "desc": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn an",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "source": "Hacker News",
+    "date": "2026-12-15",
+    "pubDate": "Tue, 15 Dec 2026 15:26:14 +0000",
+    "content": "Hacker News new | past | comments | ask | show | jobs | submit login\n\nAsk HN: How do I stop getting dumber\n\n42 points by akapadia4 52 minutes ago | past | favorite | 35 comments\n\nI m a junior dev, and my productivity has gone crazy with new AI developments, but it s also just expected growth. How do I make sure I m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information\n\nhelp\n\nsimonw 19 minutes ago | next [–]\n\nStay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the Coders at Work book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also The Law of Leaky Abstractions by Joel Spolsky: https: www.joelonsoftware.com 2002 11 11 the-law-of-leaky-a... AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I m having a ton of fun getting it to build me interactive explainers for things at the moment, for example. If you re worried about not learning right now that means you re already in a good position, because you re actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn. (Later in my career I ve also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I ve been taking tap dancing classes at community college for example, and I suck at that.)\n\nreply\n\nmfi 5 minutes ago | parent | next [–]\n\nI m having a ton of fun getting it to build me interactive explainers for things at the moment, for example This is exactly what I ve found myself doing as well! Do you mind sharing what your process looks like here? What worked well for you? I m still at an early stage, just asking Claude to create an interactive page explaining something, usually configurable for me to explore different angles of the thing I want to learn. But I see huge potential in this to accelerate my own learning, as it usually sticks better for me if I can play around and look at it visually.\n\nreply\n\ntayo42 6 minutes ago | parent | prev | next [–]\n\nAI really can make learning faster and effecient if you use it right. I had Claude code make little learning labs for things I was conceptually stuck on as I was working on something.\n\nreply\n\nzeroonetwothree 18 minutes ago | prev | next [–]\n\nIt s hard because there is a conflict between the following: 1. If you don t spend any time ac",
+    "origTitle": "Ask HN: How do I stop getting dumber",
+    "translated": true
+  },
+  {
+    "id": "perplexity-the-browser-in-the-agent-api-1797351542749",
+    "title": "Perplexity: The Browser in the Agent API",
+    "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api\nComments URL: https://news.ycombinator.com/item?id=50905922\nPoints: 29\n# Comments: 11",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "source": "Hacker News",
+    "date": "2026-12-15",
+    "pubDate": "Tue, 15 Dec 2026 15:13:59 +0000",
+    "origTitle": "Perplexity: The Browser in the Agent API",
+    "translated": true
+  },
+  {
+    "id": "gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling-1797351542749",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "desc": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nComments URL: https://news.ycombinator.com/item?id=50899404\nPoints: 800\n# Comments: 376",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "source": "Hacker News",
+    "date": "2026-12-15",
+    "pubDate": "Tue, 15 Dec 2026 00:41:50 +0000",
+    "content": "Simon Willison’s Weblog\n\nNewsletter\n\nSponsored by: Fireworks Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon\n\nGPT-6.3 Astra is a beast at video creation and 3D modeling\n\n13th December 2026\n\nIt’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\n\nI’ll share some of my own experiments and dig into how it achieved these results.\n\n2D animated AI mega-slop\n\nMatthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.\n\nI ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:\n\nAstra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:\n\nThe kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.\n\nOpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video?\n\nUnsurprisingly, the answer is code, combined with their static image generation model.\n\nAstra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6 , which was released on November 4th.\n\nHere’s one of those reference images:\n\nI extracted the prompts it sent to the image generator into this markdown file . Some highlights:\n\nAlmost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]\n\nRescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.\n\nWhy a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature .\n\nWhen I asked why it had picked a pelican, it said:\n\nIt was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark.\n\nMaking him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.\n\nAstra has a dry sense of humor which I am rather enjoying.\n\nBut let’s ta",
+    "origTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "translated": true
+  },
+  {
+    "id": "verification-of-the-alp-ge-anonymous-claude-lean-proofs-1797351542749",
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "desc": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html\nComments URL: https://news.ycombinator.com/item?id=50899093\nPoints: 140\n# Comments: 126",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "source": "Hacker News",
+    "date": "2026-12-15",
+    "pubDate": "Tue, 15 Dec 2026 00:05:28 +0000",
+    "content": "Verification of the Alpöge–Anonymous–Claude Lean proofs\n\nIndependent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December ( statements_only.tar.gz )\n\nAndrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished.\n\nEach project is built in a sandbox and its theorems are compared with the published statements and rechecked by several independent proof checkers. Results, logs and exports are posted here as they become available. Together the 15 projects come to 100,327 modules and 14,577,554 lines of Lean , on top of Mathlib.\n\nRelated: bridges from the published abc and ERH statements to the corresponding statements of Formal Conjectures; RFC 3161 timestamps of the logs, the inputs and the export hashes, taken on 13 December 2026.\n\nThe Lean source, exactly as we received and checked it: 14 tarballs (225 MB), with their hashes.\n\nSummary\n\nThe statements are the 41 Lean files Alpöge published on 7 December 2026: statements_only.tar.gz (sha256 8320c39d8c43ba74… ). Each project page shows the statements it proves and links our copy of each file.\n\nAll 41 published statements are proved in these projects : each has one or more theorems in the proofs whose statement is the published statement or, for 15 of them, its named parts.\n\n41 of 41 statements pass every check that has finished , none fails a check. For every target the comparison with the published statement passes, the proof depends only on Lean’s three standard axioms, and Lean’s kernel accepts it.\n\nSome checkers reached limits of their own on some targets (step budgets, recursion or stack depth), without rejecting anything; each project page says which and what gets past them.\n\nThese checks show that Lean accepts proofs of the published statements. Whether those statements say what is intended is a separate question, not settled here.\n\nThe 41 statements\n\nPublished statement Proved as (project) Result\n\n1 AbcInequalityFields AbcInequalityFields.Statement (project-13) pass\n\n2 AbcInequalityRationals AbcInequalityRationals.Statement (project-11) pass\n\n3 AbcInequalityRelative AbcInequalityRelative.RelativeForm (project-13)\nAbcInequalityRelative.AllDegrees (project-02) pass\n\n4 ArtinHolomorphy ArtinHolomorphy.Statement (project-zeros) pass\n\n5 BogomolovMiyaokaYau BogomolovMiyaokaYau.Statement (project-02) pass (a checker reached a limit)\n\n6 BombieriLangConjecture BombieriLangConjecture.BombieriLangBound (project-05)\nBombieriLangConjecture.LangVojtaFiniteness (project-01) pass (a checker reached a limit)\n\n7 BombieriLangHeights BombieriLangHeights.FromEquations (project-04)\nBombieriLangHeights.WithForms (project-05)\nBombieriLangHeights.ExplicitlyComputed (project-09) pass (a checker reached a limit)\n\n8 BombieriLangHypersurface BombieriLangHypersurface.Statement (project-04) pass (a checker reached a limit)\n\n9 ClassGroupsAndFields ClassGroupsAndFields.Statement (project-11) pass (a checker reache",
+    "origTitle": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "translated": true
+  },
+  {
+    "id": "nvidia-reportedly-pauses-ai-chip-shipments-to-china-1797351538352",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "desc": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch",
+    "date": "2026-12-15",
+    "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
+    "content": "Image Credits: Li Hongbo/VCG / Getty Images\n\nAI\n\nNvidia reportedly pauses AI chip shipments to China\n\nRebecca Bellan\n\n7:11 AM PST · December 15, 2026\n\nNvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws, Reuters reported , citing anonymous sources. \n\nIf true, the company s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia s more powerful AI chips to China.\n\nThe decision would also represent a sea change from Nvidia’s previous stance, which prioritized finding ways to boost sales in China, and prove a strong signal of whether Nvidia is either playing ball with the U.S. government, or simply covering gaps.\n\nOnly two weeks ago, Huang was defending the company s China strategy, saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure. He also said at the time that that Nvidia had “complied with all applicable export control and national security laws” and that did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.”\n\nFor years, the chipmaker s CEO has lobbied for looser export control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States.\n\nIn late November, Nvidia also introduced a new set of controls on its chips , including tracking requirements.\n\nNvidia will suspend its sales of four chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — that are used to run AI models and train smaller models, per Reuters.\n\nThe company also reportedly told customers it has canceled plans to ship small numbers of its newly developed, RTX Pro 5500 chip in December, in part because the system’s computing power would have exceeded U.S. export control limitations. That cancellation will hit Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for the RTX Pro 5500 cards.\n\nFollowing the announcement of new, sweeping export controls by the U.S. that aim to hinder Chinese companies ability to use advanced AI chips via data centers located in other countries, Nvidia last month reportedly paused shipments of its chips to some countries in Southeast Asia, including Malaysia, Thailand, Singapore and Indonesia.\n\nNvidia did not respond immediately to a request for comment.\n\nTopics\n\nAI , AI chips , China , Enterprise , Jensen Huang , nvidia\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nRebecca Bellan\n\nSenior Reporter\n\nRebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg,",
+    "origTitle": "Nvidia reportedly pauses AI chip shipments to China",
+    "translated": true
+  },
+  {
     "id": "claude-users-biggest-request-is-ai-safety-1797243682799",
     "title": "Claude users’ biggest request is AI safety",
     "desc": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -2326,63 +2385,6 @@
     "pubDate": "Thu, 05 Nov 2026 01:26:22 +0000",
     "content": ": : :\n\nBuy One Founder Summit Ticket, Get a Second for Free. Register now.\n\nFounder Summit begins Nov. 4, 9:00 a.m. ET. Get your pass savings deals before it starts. REGISTER HERE.\n\nClose\n\nIn Brief\n\nPosted:\n\n5:26 PM PST · November 4, 2026\n\nImage Credits: STR/NurPhoto / Getty Images\n\nLucas Ropek\n\nApple is reportedly cutting budgets for its internal AI usage\n\nApple is cutting the daily amount its engineering teams can spend on AI, Bloomberg reported Wednesday. It s a big change for a company that has worked to integrate the technology into its engineering processes.\n\nIn October, Apple lowered the daily AI spending cap for its engineering teams, decreasing it from $300 to $200, the outlet reported. And more cuts are in the works, with some allowances falling to $100 a day, sources tell Bloomberg. Outside engineering, Apple is reportedly weighing a daily limit as low as $25 a day.\n\nTechCrunch has reached out to Apple for comment.\n\nEarlier this year, a tsunami of tokenmaxxing took hold, with companies pushing staff to use AI as much as possible in the name of vaguely defined efficiency gains. The frenzy was short-lived, however, as bills for said tokens came due, and companies decided that token rationing might be a more fiscally sensible approach.\n\nConcerns persist about an apparent gap between what AI costs to build and run and the (often unclear) productivity gains the technology is suppose to generate.\n\nTopics\n\nAI , TC\n\nNovember 4\n\nBoston\n\nBuy One Pass, Get a Second Free\n\nCover more ground at TechCrunch s ultimate founder bootcamp of the year by bringing your co-founder or partner for free\n\nBook before the BOGO deal expires\n\nRegister Now\n\nNewsletters\n\nSee More\n\nSubscribe for the industry’s biggest tech news\n\nTechCrunch Daily News\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups Weekly\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nStrictlyVC\n\nProvides movers and shakers with the info they need to start their day.\n\nNo newsletters selected.\n\nSubscribe\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nRelated\n\nAI\n\nMeta acquires AI coding startup Conductor\n\nLucas Ropek\n\n6 hours ago\n\nApps\n\nApple restricts dating apps and AI companions to users 18 and up\n\nSarah Perez\n\n1 day ago\n\nAI\n\nApple Watch s AI features for rewinding and recapping conversations begin beta testing\n\nSarah Perez\n\n2 days ago\n\nLatest in AI\n\nIn Brief\n\nApple is reportedly cutting budgets for its internal AI usage\n\nLucas Ropek\n\n2 hours ago\n\nGovernment Policy\n\nAfter the midterms, a bigger clash over data centers could be coming\n\nDominic-Madori Davis\n\n2 hours ago\n\nGovernment Policy\n\nAI PACs spent millions trying to shape Congress — here s how they fared\n\nRebecca Bellan\n\n4 hours ago",
     "origTitle": "Apple is reportedly cutting budgets for its internal AI usage",
-    "translated": true
-  },
-  {
-    "id": "images-2-6-1793847486519",
-    "title": "Images 2.6",
-    "desc": "Article URL: https://openai.com/index/introducing-images-2-6/\nComments URL: https://news.ycombinator.com/item?id=50372945\nPoints: 127\n# Comments: 93",
-    "url": "https://openai.com/index/introducing-images-2-6/",
-    "source": "Hacker News",
-    "date": "2026-11-04",
-    "pubDate": "Wed, 04 Nov 2026 23:35:44 +0000",
-    "origTitle": "Images 2.6",
-    "translated": true
-  },
-  {
-    "id": "a-thousand-fewer-paths-to-root-1793847486519",
-    "title": "A thousand fewer paths to root",
-    "desc": "Article URL: https://openai.com/index/a-thousand-fewer-paths-to-root/\nComments URL: https://news.ycombinator.com/item?id=50372929\nPoints: 145\n# Comments: 95",
-    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
-    "source": "Hacker News",
-    "date": "2026-11-04",
-    "pubDate": "Wed, 04 Nov 2026 23:33:14 +0000",
-    "origTitle": "A thousand fewer paths to root",
-    "translated": true
-  },
-  {
-    "id": "qualcomm-cloud-ai-100-ultra-150w-ai-accelerator-card-with-12-1793847486520",
-    "title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
-    "desc": "Article URL: https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra\nComments URL: https://news.ycombinator.com/item?id=50370654\nPoints: 107\n# Comments: 45",
-    "url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
-    "source": "Hacker News",
-    "date": "2026-11-04",
-    "pubDate": "Wed, 04 Nov 2026 19:55:14 +0000",
-    "content": "You need to enable JavaScript to run this app.",
-    "origTitle": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
-    "translated": true
-  },
-  {
-    "id": "launch-hn-kino-ai-yc-s23-ai-media-manager-and-video-editor-1793847486520",
-    "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-    "desc": "Hi HN! I'm Luke from Kino (https://kino.ai). Kino lets you make great videos with your agents and your teammates. Storage of footage and assets, a rich video editor, and review links for teammates are",
-    "url": "https://news.ycombinator.com/item?id=50368804",
-    "source": "Hacker News",
-    "date": "2026-11-04",
-    "pubDate": "Wed, 04 Nov 2026 17:31:53 +0000",
-    "origTitle": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-    "translated": true
-  },
-  {
-    "id": "the-little-book-of-generative-ai-foundations-an-intuitive-ma-1793760590243",
-    "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-    "desc": "Article URL: https://arxiv.org/abs/2605.29713\nComments URL: https://news.ycombinator.com/item?id=50358582\nPoints: 250\n# Comments: 42",
-    "url": "https://arxiv.org/abs/2605.29713",
-    "source": "Hacker News",
-    "date": "2026-11-03",
-    "pubDate": "Tue, 03 Nov 2026 21:40:53 +0000",
-    "content": "Skip to main content\n\nSearch arXiv\n\nPress Enter to search Advanced search\n\n-->\n\nComputer Science > Machine Learning\n\narXiv:2605.29713 (cs)\n\n[Submitted on 28 May 2026 ( v1 ), last revised 8 Sep 2026 (this version, v2)]\n\nTitle: The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer\n\nAuthors: Tianhua Chen\n\nView a PDF of the paper titled The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer, by Tianhua Chen\n\nView PDF\nHTML (experimental)\n\nAbstract: This book provides a compact, derivation-oriented introduction to the mathematical foundations of modern generative artificial intelligence. Rather than surveying every recent architecture or implementation detail, it develops a coherent route through the ideas connecting major families of generative models, from PCA, probabilistic PCA, variational autoencoders, and diffusion models to normalising flows, autoregressive factorisations, GANs, Wasserstein GANs, and energy-based models. The aim is to make the structure of generative modelling more accessible without removing the mathematical substance needed to understand how these models are derived and related. The book is intended as a foundation-building primer for mathematically curious researchers, practitioners, and students.\n\nComments:\nRevised preprint version, 195 pages. Added visual explanations throughout. Comments and corrections are welcome\n\nSubjects:\n\nMachine Learning (cs.LG) ; Artificial Intelligence (cs.AI)\n\nCite as:\narXiv:2605.29713 [cs.LG]\n\n(or\narXiv:2605.29713v2 [cs.LG] for this version)\n\nhttps://doi.org/10.48550/arXiv.2605.29713\n\nFocus to learn more\n\narXiv-issued DOI via DataCite\n\nSubmission history\n\nFrom: Tianhua Chen [ view email ]\n[v1]\nThu, 28 May 2026 10:12:00 UTC (125 KB)\n\n[v2]\nTue, 8 Sep 2026 07:17:36 UTC (1,168 KB)\n\nFull-text links:\nAccess Paper:\n\nView a PDF of the paper titled The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer, by Tianhua Chen\n\nView PDF\n\nHTML (experimental)\n\nTeX Source\n\nview license\n\nAdditional Features\n\nAudio Summary\n\nCurrent browse context:\n\ncs.LG\n\nprev\n\n|\nnext\n\nnew\n|\nrecent\n| 2026-05\n\nChange to browse by:\n\ncs\ncs.AI\n\nReferences Citations\n\nSciX\n\nGoogle Scholar\n\nSemantic Scholar\n\nexport BibTeX citation\nLoading...\n\nBibTeX formatted citation\n\nloading...\n\nData provided by:\n\nBookmark\n\nBibliographic Tools\n\nBibliographic and Citation Tools\n\nBibliographic Explorer Toggle\n\nBibliographic Explorer ( What is the Explorer? )\n\nConnected Papers Toggle\n\nConnected Papers ( What is Connected Papers? )\n\nLitmaps Toggle\n\nLitmaps ( What is Litmaps? )\n\nscite.ai Toggle\n\nscite Smart Citations ( What are Smart Citations? )\n\nCode, Data, Media\n\nCode, Data and Media Associated with this Article\n\nalphaXiv Toggle\n\nalphaXiv ( What is alphaXiv? )\n\nLinks to Code Toggle\n\nCatalyzeX Code Finder for Papers ( What is CatalyzeX? )\n\nDagsHub Toggle\n\nDagsHub ( What is DagsHub? )\n\nGotitPub Toggle\n\nGotit.pub ( What is GotitPub? )\n\nHuggingface Toggle\n\nHugging Face ( What is Huggingface",
-    "origTitle": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
     "translated": true
   }
 ]
